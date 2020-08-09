@@ -1,1 +1,1 @@
-Welcome to the wings wiki!
+Checkout the website for the project [here](https://wings.sh). Currently I'm only using the wiki to manage and update the Roadmap page. This might change in the future. 
